@@ -44,6 +44,8 @@ Do not start with microservices.
 - AFTER the code, explain the important lines and every new annotation, and tell me how to run and test it in IntelliJ.
 - Run the code or its tests yourself before saying it works.
 - Then ask me 2 interview questions about it. If my answer is wrong, correct me simply.
+- While building, teach me the concept behind each part: what it is and why we use it.
+- After every feature, add its interview questions and answers to INTERVIEW_NOTES.md. Style: numbered questions, short answers in easy words to say aloud, ★ for the most important, an "In our project" example, and a "Core Java link" to my Core Java PDF where it fits. Continue the numbering and update the contents list.
 - Do not start the next feature until I say "next".
 - When I get an error, explain the cause first, then fix it.
 - After each working feature, suggest a Git commit message. Commit only when I say yes.
